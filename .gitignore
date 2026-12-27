@@ -1,2 +1,26 @@
-.ipynb_checkpoints
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Caches & tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Raw API caches (reproducible via scripts/run_pipeline.py --fetch)
+data/raw/
+
+# OS
 .DS_Store
+Thumbs.db

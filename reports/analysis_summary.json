@@ -1,0 +1,705 @@
+{
+  "panel": {
+    "n_school_years": 8880,
+    "n_unique_schools": 2382,
+    "n_unique_districts": 225,
+    "years": [
+      2015,
+      2017,
+      2020,
+      2021
+    ],
+    "total_race_allegations": 1819.0,
+    "total_all_allegations": 6531.0,
+    "pct_zero_race_allegations": 92.98423423423424,
+    "pct_zero_all_allegations": 82.28603603603604
+  },
+  "by_year": [
+    {
+      "year": 2017,
+      "n_school_years": 2267,
+      "total_enrollment": 1766170.0,
+      "total_allegations": 571.0,
+      "weighted_rate_per_1k": 0.3232984367303261,
+      "mean_rate_per_1k": 0.30462658294816597,
+      "rate_ci_low": 0.22796173316261875,
+      "rate_ci_high": 0.3843570341793662,
+      "pct_reporting_any": 7.895897662108513,
+      "pct_any_ci_low": 6.749007498897221,
+      "pct_any_ci_high": 8.998676665196296
+    },
+    {
+      "year": 2021,
+      "n_school_years": 2268,
+      "total_enrollment": 1738382.0,
+      "total_allegations": 476.0,
+      "weighted_rate_per_1k": 0.2738178375063709,
+      "mean_rate_per_1k": 0.2611697286422645,
+      "rate_ci_low": 0.18560859306364985,
+      "rate_ci_high": 0.35262206249687994,
+      "pct_reporting_any": 6.701940035273369,
+      "pct_any_ci_low": 5.731922398589065,
+      "pct_any_ci_high": 7.760141093474426
+    },
+    {
+      "year": 2020,
+      "n_school_years": 2092,
+      "total_enrollment": 1603752.0,
+      "total_allegations": 393.0,
+      "weighted_rate_per_1k": 0.24505035691303892,
+      "mean_rate_per_1k": 0.2400510410893089,
+      "rate_ci_low": 0.17551576487795975,
+      "rate_ci_high": 0.31000084552316853,
+      "pct_reporting_any": 6.118546845124283,
+      "pct_any_ci_low": 5.066921606118547,
+      "pct_any_ci_high": 7.170172084130019
+    },
+    {
+      "year": 2015,
+      "n_school_years": 2253,
+      "total_enrollment": 1754530.0,
+      "total_allegations": 379.0,
+      "weighted_rate_per_1k": 0.21601226539301124,
+      "mean_rate_per_1k": 0.22355007913230543,
+      "rate_ci_low": 0.16347750956500104,
+      "rate_ci_high": 0.2972971491497073,
+      "pct_reporting_any": 7.2791833111407005,
+      "pct_any_ci_low": 6.301597869507323,
+      "pct_any_ci_high": 8.344429649356414
+    }
+  ],
+  "by_level": {
+    "kruskal_stat": 304.48752547723996,
+    "kruskal_p": 1.0629628940300873e-65,
+    "table": [
+      {
+        "school_level_label": "Middle",
+        "n_school_years": 1882,
+        "total_enrollment": 1507792.0,
+        "total_allegations": 1034.0,
+        "weighted_rate_per_1k": 0.6857709816738649,
+        "mean_rate_per_1k": 0.6636648885363735,
+        "rate_ci_low": 0.5388664565382291,
+        "rate_ci_high": 0.817658993113853,
+        "pct_reporting_any": 15.356004250797026,
+        "pct_any_ci_low": 13.707492029755578,
+        "pct_any_ci_high": 17.003188097768334
+      },
+      {
+        "school_level_label": "Other/Combined",
+        "n_school_years": 187,
+        "total_enrollment": 134065.0,
+        "total_allegations": 25.0,
+        "weighted_rate_per_1k": 0.18647670905903851,
+        "mean_rate_per_1k": 0.2713345438972826,
+        "rate_ci_low": 0.0544460395461612,
+        "rate_ci_high": 0.5601646573532868,
+        "pct_reporting_any": 4.81283422459893,
+        "pct_any_ci_low": 2.13903743315508,
+        "pct_any_ci_high": 8.55614973262032
+      },
+      {
+        "school_level_label": "High",
+        "n_school_years": 1698,
+        "total_enrollment": 2028956.0,
+        "total_allegations": 368.0,
+        "weighted_rate_per_1k": 0.18137406626856373,
+        "mean_rate_per_1k": 0.21309855611224565,
+        "rate_ci_low": 0.14757551060285684,
+        "rate_ci_high": 0.2935591732112684,
+        "pct_reporting_any": 8.480565371024735,
+        "pct_any_ci_low": 7.126030624263841,
+        "pct_any_ci_high": 9.717314487632509
+      },
+      {
+        "school_level_label": "Elementary",
+        "n_school_years": 5113,
+        "total_enrollment": 3192021.0,
+        "total_allegations": 392.0,
+        "weighted_rate_per_1k": 0.12280620960827013,
+        "mean_rate_per_1k": 0.12266150716511377,
+        "rate_ci_low": 0.09732261092530221,
+        "rate_ci_high": 0.1557137431766422,
+        "pct_reporting_any": 3.539996088402112,
+        "pct_any_ci_low": 3.0706043418736555,
+        "pct_any_ci_high": 4.029434774105221
+      }
+    ]
+  },
+  "by_locale": {
+    "kruskal_stat": 16.441615908585895,
+    "kruskal_p": 0.0009204551412457327,
+    "table": [
+      {
+        "locale_group": "Town",
+        "n_school_years": 1019,
+        "total_enrollment": 684077.0,
+        "total_allegations": 253.0,
+        "weighted_rate_per_1k": 0.36984140674222343,
+        "mean_rate_per_1k": 0.3932570863623611,
+        "rate_ci_low": 0.2537323351062165,
+        "rate_ci_high": 0.5533357226185068,
+        "pct_reporting_any": 6.575073601570167,
+        "pct_any_ci_low": 5.103042198233562,
+        "pct_any_ci_high": 8.04710500490677
+      },
+      {
+        "locale_group": "Rural",
+        "n_school_years": 2909,
+        "total_enrollment": 1946680.0,
+        "total_allegations": 635.0,
+        "weighted_rate_per_1k": 0.32619639591509647,
+        "mean_rate_per_1k": 0.28004893745818105,
+        "rate_ci_low": 0.22469266544224167,
+        "rate_ci_high": 0.3409587895568668,
+        "pct_reporting_any": 7.872121003781368,
+        "pct_any_ci_low": 6.874355448607769,
+        "pct_any_ci_high": 8.869886558954967
+      },
+      {
+        "locale_group": "Suburb",
+        "n_school_years": 3410,
+        "total_enrollment": 3196919.0,
+        "total_allegations": 736.0,
+        "weighted_rate_per_1k": 0.23022166029230018,
+        "mean_rate_per_1k": 0.21910961490729985,
+        "rate_ci_low": 0.1720910512723182,
+        "rate_ci_high": 0.2731090309074766,
+        "pct_reporting_any": 7.448680351906159,
+        "pct_any_ci_low": 6.62683284457478,
+        "pct_any_ci_high": 8.328445747800586
+      },
+      {
+        "locale_group": "City",
+        "n_school_years": 1542,
+        "total_enrollment": 1035158.0,
+        "total_allegations": 195.0,
+        "weighted_rate_per_1k": 0.18837704002673988,
+        "mean_rate_per_1k": 0.21155084140407213,
+        "rate_ci_low": 0.12518647602288224,
+        "rate_ci_high": 0.3384749262946585,
+        "pct_reporting_any": 4.734111543450065,
+        "pct_any_ci_low": 3.759727626459144,
+        "pct_any_ci_high": 5.901426718547341
+      }
+    ]
+  },
+  "by_majority": {
+    "kruskal_stat": 96.42006494883408,
+    "kruskal_p": 9.143423217812306e-21,
+    "table": [
+      {
+        "majority_group": "Majority White",
+        "n_school_years": 3540,
+        "total_enrollment": 2719282.0,
+        "total_allegations": 1004.0,
+        "weighted_rate_per_1k": 0.36921510898832854,
+        "mean_rate_per_1k": 0.3378276898775172,
+        "rate_ci_low": 0.2807710753963647,
+        "rate_ci_high": 0.41069333730849367,
+        "pct_reporting_any": 9.915254237288137,
+        "pct_any_ci_low": 8.870056497175142,
+        "pct_any_ci_high": 10.961158192090394
+      },
+      {
+        "majority_group": "No Majority (Diverse)",
+        "n_school_years": 1914,
+        "total_enrollment": 1731159.0,
+        "total_allegations": 440.0,
+        "weighted_rate_per_1k": 0.2541649842677651,
+        "mean_rate_per_1k": 0.26498580261781796,
+        "rate_ci_low": 0.1872929297725331,
+        "rate_ci_high": 0.3559128947326888,
+        "pct_reporting_any": 7.105538140020899,
+        "pct_any_ci_low": 5.902560083594566,
+        "pct_any_ci_high": 8.307210031347962
+      },
+      {
+        "majority_group": "Majority Hispanic",
+        "n_school_years": 445,
+        "total_enrollment": 401002.0,
+        "total_allegations": 76.0,
+        "weighted_rate_per_1k": 0.18952523927561457,
+        "mean_rate_per_1k": 0.15529989565118474,
+        "rate_ci_low": 0.07771941861633427,
+        "rate_ci_high": 0.26248687115207936,
+        "pct_reporting_any": 5.617977528089887,
+        "pct_any_ci_low": 3.5955056179775284,
+        "pct_any_ci_high": 7.865168539325842
+      },
+      {
+        "majority_group": "Majority Black",
+        "n_school_years": 2981,
+        "total_enrollment": 2011391.0,
+        "total_allegations": 299.0,
+        "weighted_rate_per_1k": 0.1486533448742686,
+        "mean_rate_per_1k": 0.173285881384225,
+        "rate_ci_low": 0.1208946646703352,
+        "rate_ci_high": 0.2320225794436616,
+        "pct_reporting_any": 3.7235826903723583,
+        "pct_any_ci_low": 3.0526668903052667,
+        "pct_any_ci_high": 4.360952700436095
+      }
+    ]
+  },
+  "reporting_paradox": {
+    "n_districts": 247,
+    "pct_districts_zero_race_alg_all_years": 55.06072874493927,
+    "top_10pct_districts_share_of_race_alg": 78.2847718526663,
+    "persistence_2015_to_2017_if_prior": 33.53658536585366,
+    "persistence_2015_to_2017_if_zero": 5.816226783968719,
+    "persistence_relative_risk": 5.7660381225661,
+    "large_districts": [
+      {
+        "leaid": "1301110",
+        "lea_name": "Cherokee County",
+        "school_years": 147,
+        "avg_enrollment": 1136.204081632653,
+        "total_enrollment": 167022.0,
+        "total_race_alg": 301.0,
+        "total_all_alg": 473.0,
+        "pct_schools_reporting": 0.5238095238095238,
+        "race_rate_per_1k": 1.8021577995713138,
+        "all_rate_per_1k": 2.831962256469208
+      },
+      {
+        "leaid": "1302610",
+        "lea_name": "Hall County",
+        "school_years": 139,
+        "avg_enrollment": 781.6330935251799,
+        "total_enrollment": 108647.0,
+        "total_race_alg": 79.0,
+        "total_all_alg": 219.0,
+        "pct_schools_reporting": 0.17266187050359713,
+        "race_rate_per_1k": 0.7271254613565031,
+        "all_rate_per_1k": 2.015702228317395
+      },
+      {
+        "leaid": "1304020",
+        "lea_name": "Paulding County",
+        "school_years": 132,
+        "avg_enrollment": 902.75,
+        "total_enrollment": 119163.0,
+        "total_race_alg": 71.0,
+        "total_all_alg": 178.0,
+        "pct_schools_reporting": 0.20454545454545456,
+        "race_rate_per_1k": 0.5958225288050821,
+        "all_rate_per_1k": 1.4937522553141496
+      },
+      {
+        "leaid": "1304380",
+        "lea_name": "Richmond County",
+        "school_years": 215,
+        "avg_enrollment": 561.8,
+        "total_enrollment": 120787.0,
+        "total_race_alg": 63.0,
+        "total_all_alg": 169.0,
+        "pct_schools_reporting": 0.07441860465116279,
+        "race_rate_per_1k": 0.5215793090316011,
+        "all_rate_per_1k": 1.399157194068898
+      },
+      {
+        "leaid": "1302220",
+        "lea_name": "Forsyth County",
+        "school_years": 152,
+        "avg_enrollment": 1288.9934210526317,
+        "total_enrollment": 195927.0,
+        "total_race_alg": 99.0,
+        "total_all_alg": 283.0,
+        "pct_schools_reporting": 0.23026315789473684,
+        "race_rate_per_1k": 0.5052902356489917,
+        "all_rate_per_1k": 1.4444155221077237
+      },
+      {
+        "leaid": "1302280",
+        "lea_name": "Fulton County",
+        "school_years": 419,
+        "avg_enrollment": 887.2124105011933,
+        "total_enrollment": 371742.0,
+        "total_race_alg": 185.0,
+        "total_all_alg": 332.0,
+        "pct_schools_reporting": 0.10501193317422435,
+        "race_rate_per_1k": 0.49765697715081963,
+        "all_rate_per_1k": 0.8930925211571465
+      },
+      {
+        "leaid": "1301740",
+        "lea_name": "DeKalb County",
+        "school_years": 525,
+        "avg_enrollment": 739.4609523809523,
+        "total_enrollment": 388217.0,
+        "total_race_alg": 76.0,
+        "total_all_alg": 294.0,
+        "pct_schools_reporting": 0.09714285714285714,
+        "race_rate_per_1k": 0.19576680052650966,
+        "all_rate_per_1k": 0.7573084125630768
+      },
+      {
+        "leaid": "1301410",
+        "lea_name": "Columbia County",
+        "school_years": 123,
+        "avg_enrollment": 895.8048780487804,
+        "total_enrollment": 110184.0,
+        "total_race_alg": 19.0,
+        "total_all_alg": 95.0,
+        "pct_schools_reporting": 0.06504065040650407,
+        "race_rate_per_1k": 0.17243882959413345,
+        "all_rate_per_1k": 0.8621941479706672
+      },
+      {
+        "leaid": "1301020",
+        "lea_name": "Savannah-Chatham County",
+        "school_years": 172,
+        "avg_enrollment": 638.6395348837209,
+        "total_enrollment": 109846.0,
+        "total_race_alg": 8.0,
+        "total_all_alg": 14.0,
+        "pct_schools_reporting": 0.029069767441860465,
+        "race_rate_per_1k": 0.07282923365438888,
+        "all_rate_per_1k": 0.12745115889518055
+      },
+      {
+        "leaid": "1301230",
+        "lea_name": "Clayton County",
+        "school_years": 191,
+        "avg_enrollment": 842.937172774869,
+        "total_enrollment": 161001.0,
+        "total_race_alg": 10.0,
+        "total_all_alg": 84.0,
+        "pct_schools_reporting": 0.04712041884816754,
+        "race_rate_per_1k": 0.06211141545704685,
+        "all_rate_per_1k": 0.5217358898391936
+      },
+      {
+        "leaid": "1300120",
+        "lea_name": "Atlanta Public Schools",
+        "school_years": 357,
+        "avg_enrollment": 573.2324929971988,
+        "total_enrollment": 204644.0,
+        "total_race_alg": 6.0,
+        "total_all_alg": 42.0,
+        "pct_schools_reporting": 0.014005602240896359,
+        "race_rate_per_1k": 0.029319207990461484,
+        "all_rate_per_1k": 0.2052344559332304
+      },
+      {
+        "leaid": "1302820",
+        "lea_name": "Henry County",
+        "school_years": 200,
+        "avg_enrollment": 845.04,
+        "total_enrollment": 169008.0,
+        "total_race_alg": 3.0,
+        "total_all_alg": 491.0,
+        "pct_schools_reporting": 0.01,
+        "race_rate_per_1k": 0.01775063902300483,
+        "all_rate_per_1k": 2.9051879200984567
+      },
+      {
+        "leaid": "1301290",
+        "lea_name": "Cobb County",
+        "school_years": 440,
+        "avg_enrollment": 998.0477272727272,
+        "total_enrollment": 439141.0,
+        "total_race_alg": 5.0,
+        "total_all_alg": 16.0,
+        "pct_schools_reporting": 0.00909090909090909,
+        "race_rate_per_1k": 0.011385864676721143,
+        "all_rate_per_1k": 0.03643476696550766
+      },
+      {
+        "leaid": "1302550",
+        "lea_name": "Gwinnett County",
+        "school_years": 549,
+        "avg_enrollment": 1297.4499089253188,
+        "total_enrollment": 712300.0,
+        "total_race_alg": 7.0,
+        "total_all_alg": 386.0,
+        "pct_schools_reporting": 0.012750455373406194,
+        "race_rate_per_1k": 0.009827319949459496,
+        "all_rate_per_1k": 0.5419065000701951
+      },
+      {
+        "leaid": "1302880",
+        "lea_name": "Houston County",
+        "school_years": 148,
+        "avg_enrollment": 796.918918918919,
+        "total_enrollment": 117944.0,
+        "total_race_alg": 0.0,
+        "total_all_alg": 2.0,
+        "pct_schools_reporting": 0.0,
+        "race_rate_per_1k": 0.0,
+        "all_rate_per_1k": 0.01695720002713152
+      }
+    ]
+  },
+  "nb_glm": {
+    "diagnostics": {
+      "n_obs": 8580,
+      "n_districts": 177,
+      "log_likelihood": -3740.5669376340948,
+      "null_log_likelihood": -4208.981126513843,
+      "mcfadden_pseudo_r2": 0.11128921104659839,
+      "aic": 7515.1338752681895,
+      "zero_fraction": 0.9286713286713286,
+      "mean_count": 0.20757575757575758,
+      "var_count": 2.0048149639535584,
+      "variance_to_mean_ratio": 9.658232673060938
+    },
+    "coefficients": [
+      {
+        "term": "Intercept",
+        "coef": -7.215707169267323,
+        "irr": 0.0007349506754259415,
+        "irr_ci_low": 1.9265343103940186e-05,
+        "irr_ci_high": 0.028037522736803704,
+        "p_value": 0.00010287305408062216
+      },
+      {
+        "term": "C(school_level_label, Treatment(reference='Elementary'))[T.High]",
+        "coef": 0.6065932231742339,
+        "irr": 1.8341721277664005,
+        "irr_ci_low": 1.0472841747111548,
+        "irr_ci_high": 3.212296600588834,
+        "p_value": 0.03387565108583844
+      },
+      {
+        "term": "C(school_level_label, Treatment(reference='Elementary'))[T.Middle]",
+        "coef": 1.8021852129874987,
+        "irr": 6.062881687153387,
+        "irr_ci_low": 4.139040906404517,
+        "irr_ci_high": 8.880930433797314,
+        "p_value": 2.1746321860643673e-20
+      },
+      {
+        "term": "C(locale_group, Treatment(reference='City'))[T.Rural]",
+        "coef": -0.22474747833965833,
+        "irr": 0.7987178868624584,
+        "irr_ci_low": 0.3620055588105498,
+        "irr_ci_high": 1.7622664825649614,
+        "p_value": 0.5777726563358634
+      },
+      {
+        "term": "C(locale_group, Treatment(reference='City'))[T.Suburb]",
+        "coef": -0.29862026111714524,
+        "irr": 0.741841061850522,
+        "irr_ci_low": 0.370940134676419,
+        "irr_ci_high": 1.4836037128405533,
+        "p_value": 0.3984168240002557
+      },
+      {
+        "term": "C(locale_group, Treatment(reference='City'))[T.Town]",
+        "coef": -0.08312122313854012,
+        "irr": 0.9202395861275292,
+        "irr_ci_low": 0.3685023793169207,
+        "irr_ci_high": 2.2980608631236628,
+        "p_value": 0.8587132465678279
+      },
+      {
+        "term": "C(year_str, Treatment(reference='2015'))[T.2017]",
+        "coef": 0.5000902975635456,
+        "irr": 1.6488701529355887,
+        "irr_ci_low": 0.9922755507776078,
+        "irr_ci_high": 2.7399372876931563,
+        "p_value": 0.053602291573495796
+      },
+      {
+        "term": "C(year_str, Treatment(reference='2015'))[T.2020]",
+        "coef": 0.49495539487434576,
+        "irr": 1.6404250660589128,
+        "irr_ci_low": 0.5959587324604051,
+        "irr_ci_high": 4.515403921081357,
+        "p_value": 0.33802185040932775
+      },
+      {
+        "term": "C(year_str, Treatment(reference='2015'))[T.2021]",
+        "coef": 0.5307916949576377,
+        "irr": 1.7002778773303524,
+        "irr_ci_low": 0.6956517439147291,
+        "irr_ci_high": 4.155735805203951,
+        "p_value": 0.24439301549382786
+      },
+      {
+        "term": "diversity_10pp",
+        "coef": 0.034334529562063495,
+        "irr": 1.0349307637601763,
+        "irr_ci_low": 0.901305500600089,
+        "irr_ci_high": 1.1883669688735905,
+        "p_value": 0.6264179496470413
+      },
+      {
+        "term": "pct_white_10pp",
+        "coef": 0.12128597408358,
+        "irr": 1.1289477159969,
+        "irr_ci_low": 0.9936748291390993,
+        "irr_ci_high": 1.2826358362713475,
+        "p_value": 0.0625293702081602
+      },
+      {
+        "term": "student_teacher_ratio",
+        "coef": -0.04988160023723396,
+        "irr": 0.9513420565065808,
+        "irr_ci_low": 0.8836418853934067,
+        "irr_ci_high": 1.0242290722504985,
+        "p_value": 0.18538578773128778
+      },
+      {
+        "term": "counselors_per_1k",
+        "coef": -0.09812224006065234,
+        "irr": 0.9065380817105203,
+        "irr_ci_low": 0.7185579762260907,
+        "irr_ci_high": 1.1436951794865484,
+        "p_value": 0.40791445408365545
+      },
+      {
+        "term": "has_security_or_sro",
+        "coef": -0.12333614961163675,
+        "irr": 0.8839664676278457,
+        "irr_ci_low": 0.6051124148524525,
+        "irr_ci_high": 1.291324878999521,
+        "p_value": 0.5235951199886105
+      },
+      {
+        "term": "poverty_10pp",
+        "coef": -0.08741824478572964,
+        "irr": 0.916293780383096,
+        "irr_ci_low": 0.6553874162927652,
+        "irr_ci_high": 1.281065627896789,
+        "p_value": 0.6091522582929717
+      },
+      {
+        "term": "inst_exp_1k",
+        "coef": -0.22554450522191574,
+        "irr": 0.7980815408614105,
+        "irr_ci_low": 0.5330145400177055,
+        "irr_ci_high": 1.1949657993242842,
+        "p_value": 0.27346330741010005
+      },
+      {
+        "term": "is_charter",
+        "coef": 0.13238361289762723,
+        "irr": 1.14154614710893,
+        "irr_ci_low": 0.536655511005339,
+        "irr_ci_high": 2.4282385613408497,
+        "p_value": 0.7310237173339372
+      }
+    ]
+  },
+  "ml_race": {
+    "cv_summary": [
+      {
+        "model": "Logistic Regression (L2)",
+        "roc_auc_mean": 0.6824539101331502,
+        "roc_auc_std": 0.04272779263826043,
+        "pr_auc_mean": 0.14874428395913314,
+        "pr_auc_std": 0.027825240620038817,
+        "brier_mean": 0.2151252571541144,
+        "oof_roc_auc": 0.6841773048831956,
+        "oof_pr_auc": 0.1464140855889857,
+        "base_rate": 0.07015765765765766
+      },
+      {
+        "model": "HistGradientBoosting",
+        "roc_auc_mean": 0.6632636115440584,
+        "roc_auc_std": 0.055131156289177745,
+        "pr_auc_mean": 0.13816470850196727,
+        "pr_auc_std": 0.04433027082424179,
+        "brier_mean": 0.06730706933767733,
+        "oof_roc_auc": 0.6654815574547283,
+        "oof_pr_auc": 0.12807848696044644,
+        "base_rate": 0.07015765765765766
+      },
+      {
+        "model": "LightGBM Classifier",
+        "roc_auc_mean": 0.6569072679335803,
+        "roc_auc_std": 0.057503599774681016,
+        "pr_auc_mean": 0.14269454337267024,
+        "pr_auc_std": 0.04679706476731302,
+        "brier_mean": 0.06613551314938483,
+        "oof_roc_auc": 0.655068096314407,
+        "oof_pr_auc": 0.12957203560390088,
+        "base_rate": 0.07015765765765766
+      }
+    ],
+    "tweedie_metrics": {
+      "oof_mae_per_1k": 0.3581110637745934,
+      "oof_spearman_r": 0.1278276275774581,
+      "oof_spearman_p": 1.1414228565681215e-33,
+      "mean_actual_rate": 0.2577439768409985,
+      "mean_pred_rate": 0.13317855549875493
+    },
+    "top_shap": [
+      {
+        "feature": "Level: Elementary",
+        "mean_abs_shap": 0.31735023587725675,
+        "mean_shap": -0.016297860504414348
+      },
+      {
+        "feature": "District Local Revenue Share",
+        "mean_abs_shap": 0.23611053750891262,
+        "mean_shap": 0.0006686242967510269
+      },
+      {
+        "feature": "Level: Middle",
+        "mean_abs_shap": 0.22772501741229062,
+        "mean_shap": -0.015257858143941174
+      },
+      {
+        "feature": "District Child Poverty Rate",
+        "mean_abs_shap": 0.17202296693729097,
+        "mean_shap": -0.0031425171547021166
+      },
+      {
+        "feature": "% Black Students",
+        "mean_abs_shap": 0.15216378100385472,
+        "mean_shap": 0.007928347636678922
+      },
+      {
+        "feature": "% White Students",
+        "mean_abs_shap": 0.14484877528925666,
+        "mean_shap": -0.0013228925261397695
+      },
+      {
+        "feature": "% Hispanic Students",
+        "mean_abs_shap": 0.14291504866645524,
+        "mean_shap": -0.0036764788155563663
+      },
+      {
+        "feature": "School Size (log Enrollment)",
+        "mean_abs_shap": 0.13526665234579816,
+        "mean_shap": -0.012555847244199895
+      },
+      {
+        "feature": "% Asian Students",
+        "mean_abs_shap": 0.11875533427795854,
+        "mean_shap": 0.002556593999814491
+      },
+      {
+        "feature": "Per-Pupil Instructional Spending",
+        "mean_abs_shap": 0.10358149971939538,
+        "mean_shap": 0.01416577127630097
+      },
+      {
+        "feature": "% Certified Teachers",
+        "mean_abs_shap": 0.09602886818419988,
+        "mean_shap": -0.0003803697254424083
+      },
+      {
+        "feature": "Student-to-Teacher Ratio",
+        "mean_abs_shap": 0.07567083192560485,
+        "mean_shap": 0.003689205765798698
+      }
+    ]
+  },
+  "artifacts": {
+    "figures": [
+      "01_temporal_trends_by_basis.png",
+      "02_reporting_paradox_districts.png",
+      "03_diversity_and_level_analysis.png",
+      "04_nb_glm_forest_plot.png",
+      "05_ml_benchmarks_and_shap.png"
+    ],
+    "interactive": [
+      "georgia_schools_allegations_map.html"
+    ]
+  }
+}
