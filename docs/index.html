@@ -3,151 +3,153 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Georgia School Discrimination &amp; Harassment Analysis (2015–2021)</title>
-  <meta name="description" content="Interactive civil-rights data science investigation of 8,880 Georgia public school-year observations across 2,382 schools and 225 districts (2015–2021).">
+  <title>Zero ≠ Zero — Georgia School Harassment Reporting (2015–2021)</title>
+  <meta name="description" content="An investigative data report on civil-rights harassment reporting across 2,382 Georgia public schools and 225 districts (2015–2021).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="hero">
-    <div class="container">
-      <div class="hero-top">
-        <span class="eyebrow">CRDC · NCES CCD · U.S. Census SAIPE (2015–2021)</span>
-        <div class="hero-links">
-          <a href="https://github.com/kevinlwebb/School-Discrimination-Analysis" target="_blank" rel="noopener noreferrer" class="btn-ghost">GitHub Repo ↗</a>
-          <a href="https://kevinlwebb.github.io/" class="btn-ghost">Kevin Webb</a>
-        </div>
+  <div class="sheet">
+    <!-- Newspaper Masthead -->
+    <header class="masthead">
+      <div class="masthead-bar">
+        <span class="mono">DATA INVESTIGATION · CRDC / NCES / SAIPE</span>
+        <nav class="masthead-nav">
+          <a href="https://github.com/kevinlwebb/School-Discrimination-Analysis" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
+          <span class="dot">·</span>
+          <a href="https://kevinlwebb.github.io/">Kevin Webb</a>
+        </nav>
       </div>
-      <h1>Georgia School Discrimination &amp; Harassment Analysis</h1>
-      <p class="subtitle">
-        A multi-wave investigation of civil-rights harassment and bullying allegations across Georgia public schools—examining the district reporting paradox, the middle school inflection point, Negative Binomial GLM controls, and leak-free ML generalization.
-      </p>
-      <div class="kpi-grid" id="kpiGrid">
-        <div class="kpi-card"><div class="kpi-val" id="kpiObs">8,880</div><div class="kpi-label">School-Year Observations</div></div>
-        <div class="kpi-card"><div class="kpi-val" id="kpiSchools">2,382</div><div class="kpi-label">Georgia Public Schools</div></div>
-        <div class="kpi-card"><div class="kpi-val" id="kpiDistricts">225</div><div class="kpi-label">School Districts</div></div>
-        <div class="kpi-card"><div class="kpi-val accent" id="kpiZero">93.0%</div><div class="kpi-label">Report 0 Race Allegations</div></div>
+      <div class="masthead-body">
+        <p class="kicker">GEORGIA PUBLIC SCHOOLS · 2015–2021</p>
+        <h1>Zero Doesn’t Mean Zero: The Reporting Paradox in Georgia School Harassment Data</h1>
+        <p class="dek">
+          Across 8,880 school-year records, 93% of Georgia schools report zero race-based harassment allegations—while middle schools drive over half of all reported cases statewide.
+        </p>
       </div>
-    </div>
-  </header>
+      <!-- Typographic Print Stat Strip (no SaaS boxes) -->
+      <div class="stat-strip">
+        <div class="stat-item"><strong id="kpiObs">8,880</strong><span>school-years</span></div>
+        <div class="stat-item"><strong id="kpiSchools">2,382</strong><span>public schools</span></div>
+        <div class="stat-item"><strong id="kpiDistricts">225</strong><span>districts</span></div>
+        <div class="stat-item"><strong class="crimson" id="kpiZero">93.0%</strong><span>report zero</span></div>
+      </div>
+    </header>
 
-  <main class="container">
-    <!-- Key Findings -->
-    <section class="section">
-      <h2>Executive Findings</h2>
-      <div class="findings-grid">
-        <article class="finding-card">
-          <span class="badge">01 · Reporting Paradox</span>
-          <h3>Zero ≠ Zero Across Districts</h3>
-          <p>93.0% of Georgia school-years report zero race-based harassment allegations, and the top 10% of reporting districts account for 78.3% of all statewide allegations—revealing persistent district-level reporting regimes.</p>
-        </article>
-        <article class="finding-card">
-          <span class="badge">02 · Grade Inflection</span>
-          <h3>Middle Schools Drive 56.8% of Allegations</h3>
-          <p>Despite representing just 22% of enrollment, Middle Schools account for 1,034 of 1,819 race allegations (6.06× higher incidence rate than Elementary Schools in a district-clustered Negative Binomial GLM, p &lt; 10⁻²⁰).</p>
-        </article>
-        <article class="finding-card">
-          <span class="badge">03 · Confounding</span>
-          <h3>Naive Bivariate Correlations Mislead</h3>
-          <p>Once controlling for school level, enrollment, locale, staffing, district poverty, and per-pupil spending with district-clustered standard errors, naive diversity and staffing correlations lose statistical significance.</p>
-        </article>
-        <article class="finding-card">
-          <span class="badge">04 · Leak-Free ML</span>
-          <h3>Regularized Models Outperform on Unseen Districts</h3>
-          <p>Using 5-fold StratifiedGroupKFold grouped by district (<code>leaid</code>), L2 Logistic Regression achieves OOF ROC-AUC = 0.684 (PR-AUC = 0.146, &gt;2× base rate), outperforming boosted trees on unseen districts.</p>
-        </article>
-      </div>
-    </section>
+    <main>
+      <!-- Section I: Interactive Breakdown -->
+      <section class="editorial-block">
+        <div class="block-header">
+          <div>
+            <span class="fig-num">EXHIBIT 01</span>
+            <h2>Where Allegations Concentrate</h2>
+          </div>
+          <div class="dim-tabs" role="tablist" aria-label="Breakdown dimension">
+            <button type="button" class="dim-tab is-active" data-dim="by_level">School Level</button>
+            <button type="button" class="dim-tab" data-dim="by_year">Wave Year</button>
+            <button type="button" class="dim-tab" data-dim="by_locale">Locale</button>
+            <button type="button" class="dim-tab" data-dim="by_majority">Demographics</button>
+          </div>
+        </div>
 
-    <!-- Interactive Breakdown Explorer -->
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <h2>Interactive Rate Explorer</h2>
-          <p class="muted">Compare weighted race-based allegation rates per 1,000 students with 95% bootstrap confidence intervals.</p>
-        </div>
-        <div class="tab-bar" role="tablist" aria-label="Breakdown dimension">
-          <button type="button" class="tab-btn is-active" data-dim="by_level">School Level</button>
-          <button type="button" class="tab-btn" data-dim="by_year">Survey Year</button>
-          <button type="button" class="tab-btn" data-dim="by_locale">Locale</button>
-          <button type="button" class="tab-btn" data-dim="by_majority">Racial Majority</button>
-        </div>
-      </div>
-      <div class="card">
-        <div id="breakdownBars" class="bar-list"></div>
-        <div class="table-wrap">
-          <table class="data-table" id="breakdownTable">
+        <p class="lead-note" id="dimCaption">
+          Middle schools account for 56.8% of all race-based allegations despite representing 22% of enrollment (6.06× Elementary incidence rate in a district-clustered Negative Binomial GLM).
+        </p>
+
+        <div id="breakdownBars" class="lollipop-chart"></div>
+
+        <div class="table-scroll">
+          <table class="ledger" id="breakdownTable">
             <thead>
               <tr>
-                <th>Group</th>
-                <th class="num">School-Years</th>
+                <th>Segment</th>
+                <th class="num">School-Yrs</th>
                 <th class="num">Enrollment</th>
                 <th class="num">Allegations</th>
                 <th class="num">Rate / 1k</th>
-                <th class="num">% Reporting Any</th>
+                <th class="num">% Any</th>
               </tr>
             </thead>
             <tbody></tbody>
           </table>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Interactive Map -->
-    <section class="section">
-      <div class="section-head">
-        <div>
-          <h2>Interactive Georgia Schools Map</h2>
-          <p class="muted">Explore reported harassment allegations spatially across Georgia public schools.</p>
+      <!-- Section II: Interactive Map Plate -->
+      <section class="editorial-block">
+        <div class="block-header">
+          <div>
+            <span class="fig-num">EXHIBIT 02</span>
+            <h2>Statewide Geographic Distribution</h2>
+          </div>
+          <a href="assets/interactive/georgia_schools_allegations_map.html" target="_blank" rel="noopener noreferrer" class="plate-link">Open Fullscreen Map ↗</a>
         </div>
-        <a href="assets/interactive/georgia_schools_allegations_map.html" target="_blank" rel="noopener noreferrer" class="btn-primary">Open Fullscreen Map ↗</a>
-      </div>
-      <div class="map-frame-wrap">
-        <iframe
-          src="assets/interactive/georgia_schools_allegations_map.html"
-          title="Interactive Georgia Public Schools Allegations Map"
-          loading="lazy"
-        ></iframe>
-      </div>
-    </section>
+        <div class="map-plate">
+          <iframe
+            src="assets/interactive/georgia_schools_allegations_map.html"
+            title="Interactive Georgia Public Schools Allegations Map"
+            loading="lazy"
+          ></iframe>
+        </div>
+        <p class="plate-caption">
+          Interactive map of reported harassment allegations across Georgia public schools (2015–2021). Hover or click markers to inspect district-level reporting concentration.
+        </p>
+      </section>
 
-    <!-- Visual Story Gallery -->
-    <section class="section">
-      <h2>Visual Story &amp; Diagnostic Figures</h2>
-      <p class="muted">Click any figure to inspect full resolution.</p>
-      <div class="gallery-grid" id="galleryGrid">
-        <figure class="fig-card" data-src="assets/figures/01_temporal_trends_by_basis.png" data-caption="Multi-Year Trends Across All 5 Civil-Rights Bases (2015–2021)">
-          <img src="assets/figures/01_temporal_trends_by_basis.png" alt="Temporal trends across civil-rights bases" loading="lazy">
-          <figcaption>1. Multi-Year Trends Across All 5 Civil-Rights Bases (2015–2021)</figcaption>
-        </figure>
-        <figure class="fig-card" data-src="assets/figures/02_reporting_paradox_districts.png" data-caption="The Reporting Paradox: District Concentration & Persistence">
-          <img src="assets/figures/02_reporting_paradox_districts.png" alt="District reporting paradox" loading="lazy">
-          <figcaption>2. The Reporting Paradox Across Georgia's Largest Districts</figcaption>
-        </figure>
-        <figure class="fig-card" data-src="assets/figures/03_diversity_and_level_analysis.png" data-caption="School Level Inflection Point & Racial Composition Analysis">
-          <img src="assets/figures/03_diversity_and_level_analysis.png" alt="Diversity and school level analysis" loading="lazy">
-          <figcaption>3. School Level Inflection Point &amp; Diversity Analysis</figcaption>
-        </figure>
-        <figure class="fig-card" data-src="assets/figures/04_nb_glm_forest_plot.png" data-caption="Negative Binomial GLM Incidence Rate Ratios (District-Clustered SEs)">
-          <img src="assets/figures/04_nb_glm_forest_plot.png" alt="Negative Binomial GLM forest plot" loading="lazy">
-          <figcaption>4. Negative Binomial GLM Forest Plot (District-Clustered SEs)</figcaption>
-        </figure>
-        <figure class="fig-card" data-src="assets/figures/05_ml_benchmarks_and_shap.png" data-caption="Leak-Free StratifiedGroupKFold ML Benchmarks & SHAP Drivers">
-          <img src="assets/figures/05_ml_benchmarks_and_shap.png" alt="ML benchmarks and SHAP feature importance" loading="lazy">
-          <figcaption>5. Leak-Free ML Benchmarks &amp; SHAP TreeExplainer Drivers</figcaption>
-        </figure>
-      </div>
-    </section>
-  </main>
+      <!-- Section III: 3 Concise Print Findings -->
+      <section class="editorial-block">
+        <span class="fig-num">KEY FINDINGS</span>
+        <div class="columns-3">
+          <article class="col-note">
+            <h3>1. Persistent District Regimes</h3>
+            <p>The top 10% of reporting districts account for <strong>78.3%</strong> of all statewide race allegations. Schools reporting ≥1 allegation in 2015 were <strong>5.8× more likely</strong> to report again in 2017.</p>
+          </article>
+          <article class="col-note">
+            <h3>2. Confounding Overturns Naive Trends</h3>
+            <p>Once controlling for grade level, enrollment, poverty, and spending with district-clustered SEs, raw diversity and staffing correlations lose statistical significance (<em>p</em> &gt; 0.19).</p>
+          </article>
+          <article class="col-note">
+            <h3>3. Leak-Free District Generalization</h3>
+            <p>Grouped by district (<code>leaid</code>) under 5-fold StratifiedGroupKFold, L2 Logistic Regression reaches <strong>0.684 ROC-AUC</strong> (PR-AUC 0.146, &gt;2× base rate), beating boosted trees on unseen districts.</p>
+          </article>
+        </div>
+      </section>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>Built with GitHub Actions &amp; GitHub Pages · Data: U.S. Dept. of Education CRDC, NCES CCD, U.S. Census SAIPE</span>
+      <!-- Section IV: Diagnostic Plates -->
+      <section class="editorial-block">
+        <span class="fig-num">DIAGNOSTIC PLATES · CLICK TO ENLARGE</span>
+        <div class="plates-grid">
+          <figure class="plate" data-src="assets/figures/01_temporal_trends_by_basis.png" data-caption="Plate 1 — Multi-Year Trends Across All 5 Civil-Rights Bases (2015–2021)">
+            <img src="assets/figures/01_temporal_trends_by_basis.png" alt="Temporal trends across civil-rights bases" loading="lazy">
+            <figcaption><span>01</span> Multi-Year Trends (2015–2021)</figcaption>
+          </figure>
+          <figure class="plate" data-src="assets/figures/02_reporting_paradox_districts.png" data-caption="Plate 2 — The Reporting Paradox Across Georgia's Largest Districts">
+            <img src="assets/figures/02_reporting_paradox_districts.png" alt="District reporting paradox" loading="lazy">
+            <figcaption><span>02</span> District Reporting Paradox</figcaption>
+          </figure>
+          <figure class="plate" data-src="assets/figures/03_diversity_and_level_analysis.png" data-caption="Plate 3 — Middle School Inflection Point & Racial Composition">
+            <img src="assets/figures/03_diversity_and_level_analysis.png" alt="School level and diversity analysis" loading="lazy">
+            <figcaption><span>03</span> Level &amp; Diversity Breakdown</figcaption>
+          </figure>
+          <figure class="plate" data-src="assets/figures/04_nb_glm_forest_plot.png" data-caption="Plate 4 — Negative Binomial GLM Incidence Rate Ratios (District-Clustered SEs)">
+            <img src="assets/figures/04_nb_glm_forest_plot.png" alt="Negative Binomial GLM forest plot" loading="lazy">
+            <figcaption><span>04</span> Negative Binomial GLM Forest Plot</figcaption>
+          </figure>
+          <figure class="plate" data-src="assets/figures/05_ml_benchmarks_and_shap.png" data-caption="Plate 5 — Leak-Free ML Benchmarks & SHAP Drivers">
+            <img src="assets/figures/05_ml_benchmarks_and_shap.png" alt="ML benchmarks and SHAP" loading="lazy">
+            <figcaption><span>05</span> ML Benchmarks &amp; SHAP</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <span>Sources: U.S. Dept. of Education CRDC, NCES CCD, U.S. Census SAIPE</span>
       <span id="buildStamp" class="mono"></span>
-    </div>
-  </footer>
+    </footer>
+  </div>
 
   <div class="lightbox" id="lightbox" hidden>
     <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
